@@ -1752,7 +1752,7 @@ PODS:
     - react-native-config/App (= 1.6.1)
   - react-native-config/App (1.6.1):
     - React-Core
-  - react-native-flybuy-core (2.29.0):
+  - react-native-flybuy-core (2.29.1):
     - boost
     - DoubleConversion
     - fast_float
@@ -1780,36 +1780,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
-  - react-native-flybuy-livestatus (2.29.0):
-    - boost
-    - DoubleConversion
-    - fast_float
-    - fmt
-    - glog
-    - hermes-engine
-    - RCT-Folly
-    - RCT-Folly/Fabric
-    - RCTRequired
-    - RCTTypeSafety
-    - React-Core
-    - React-debug
-    - React-Fabric
-    - React-featureflags
-    - React-graphics
-    - React-ImageManager
-    - React-jsi
-    - react-native-flybuy-core
-    - React-NativeModulesApple
-    - React-RCTFabric
-    - React-renderercss
-    - React-rendererdebug
-    - React-utils
-    - ReactCodegen
-    - ReactCommon/turbomodule/bridging
-    - ReactCommon/turbomodule/core
-    - SocketRocket
-    - Yoga
-  - react-native-flybuy-notify (2.29.0):
+  - react-native-flybuy-livestatus (2.29.1):
     - boost
     - DoubleConversion
     - fast_float
@@ -1838,7 +1809,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
-  - react-native-flybuy-pickup (2.29.0):
+  - react-native-flybuy-notify (2.29.1):
     - boost
     - DoubleConversion
     - fast_float
@@ -1867,7 +1838,36 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
-  - react-native-flybuy-presence (2.29.0):
+  - react-native-flybuy-pickup (2.29.1):
+    - boost
+    - DoubleConversion
+    - fast_float
+    - fmt
+    - glog
+    - hermes-engine
+    - RCT-Folly
+    - RCT-Folly/Fabric
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - react-native-flybuy-core
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/bridging
+    - ReactCommon/turbomodule/core
+    - SocketRocket
+    - Yoga
+  - react-native-flybuy-presence (2.29.1):
     - boost
     - DoubleConversion
     - fast_float
@@ -2698,11 +2698,11 @@ SPEC CHECKSUMS:
   React-Mapbuffer: 8f8bba0802f49d7926602c5c276f2a2083a5ac55
   React-microtasksnativemodule: 1e4d3178ba5d5000b351b902c603fb0c9d60649e
   react-native-config: 8ebcf99c9ed605aea6ecea5ecb80416c63f0fbdc
-  react-native-flybuy-core: 13d9d146d44621c8087b30267a83836be2d9f07a
-  react-native-flybuy-livestatus: db233c324f23bbc9a8ba80dc1841d2e5e075fc76
-  react-native-flybuy-notify: f024f25653bf59fb06a31a81371b86a605e9b497
-  react-native-flybuy-pickup: cc778eef14f6b9e48bc41c2040f153e26e67835f
-  react-native-flybuy-presence: 929621f45f35b5f6a1e54027b07da520449e5833
+  react-native-flybuy-core: 5a168dbe49f0ff4fff3b477649eaefd5f6de9a0e
+  react-native-flybuy-livestatus: 4e01a3e22a9527928876f4ebf111b471b0f801f0
+  react-native-flybuy-notify: dc9f0956a99bef793230684addd129433c5453de
+  react-native-flybuy-pickup: 52a6866f6178e3f1e162404babbaf990f6c7c7a0
+  react-native-flybuy-presence: cc4a0202976f61c2a36e2dba539d782fcd633e07
   react-native-safe-area-context: 700f3e707470d3cef056231541c77df29a5f0d9e
   React-NativeModulesApple: 183f9bd5b20a51a8b016e90be78ed6c1538da4a7
   React-oscompat: d5e3366fbd6c7150e17c1bda85eab583a6fa9fce
